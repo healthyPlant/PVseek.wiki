@@ -306,7 +306,7 @@ sampleName_1.fq.gz, sampleName_2.fq.gz
 
 After setting all necessary key/values in the config file, you can run PVseek using the following command.
 ```shell
-snakemake  --configfile /path/to/myfolder/config.yaml -s /path/to/PhytoPipe/Snakefile --config workDir=/path/to/output/folder fastqDir=/path/to/input/fastq/folder --cores [number of cores ex. 16]
+snakemake  --configfile /path/to/myfolder/config.yaml -s /path/to/PVseek/Snakefile --config workDir=/path/to/output/folder fastqDir=/path/to/input/fastq/folder --cores [number of cores ex. 16]
 ```
 **Important:** For workDir and fastqDir paths, full paths must be used. Only fastq/fq.gz files are accepted.
 
