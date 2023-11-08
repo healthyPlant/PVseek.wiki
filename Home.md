@@ -37,6 +37,7 @@ pip install biopython==1.79
 pip install pandas==1.3.5
 pip install pysam==0.20.0
 pip install matplotlib==3.5.2
+pip install Cython
 ```
 
 * [Snakemake](https://snakemake.readthedocs.io/en/stable/)
@@ -44,6 +45,7 @@ pip install matplotlib==3.5.2
 You can install the latest version of snakemake through its [Github page](https://snakemake.readthedocs.io/en/stable/). The snakemake version must be higher than v5.13. 
 ```shell
 $ git clone https://github.com/snakemake/snakemake.git
+$ cd snakemake
 $ python setup.py install
 $ snakemake -v
 ```
